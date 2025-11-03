@@ -1,0 +1,222 @@
+@import url(css/time.css);
+@import url(css/slider.css);
+@import url(css/block.css);
+
+
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: #d0dad8;
+     top: 0px !important; 
+     font-family: "PT Sans", sans-serif;
+     font-weight: 700;
+     font-style: normal;
+}
+
+.open {
+    display: flex !important;
+}
+
+/* --- Вирівнюємо шапку і бургер --- */
+.header__block {
+    background-color: #202846;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* щоб бургер не з’їжджав */
+    padding: 10px 30px; /* трішки більше простору */
+    box-sizing: border-box;
+}
+
+.header__logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.Img {
+    width: 100px;
+   
+}
+
+.list {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+
+.list span {
+    color: #fff;
+    padding: 23px;
+}
+
+.li {
+    display: flex;
+}
+
+.item {
+    list-style: none;
+}
+
+.link {
+    color: #fff;
+    text-decoration: none;
+}
+
+.link:hover{
+    color: #b4e8f8;
+}
+
+#languageSwitcher {
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 20px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: color 0.3s ease, transform 0.2s ease;
+    outline: none;
+    appearance: none; /* прибирає стандартну стрілку браузера */
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+/* При наведенні — легкий ефект */
+#languageSwitcher:hover {
+   
+    transform: scale(1.05);
+}
+
+
+
+/* Стиль випадаючого списку (опцій) */
+#languageSwitcher option {
+    
+    color: #000000; /* чорний текст */
+    margin: 30px;
+}
+
+  /* Приховуємо банер Google */
+  .goog-te-banner-frame.skiptranslate, .goog-te-gadget-icon {
+    display: none !important;
+  }
+ 
+
+
+/* ---------------------------------------------BURGER------------------------------------ */
+
+nav {
+    position: relative;
+    z-index: 9999; /* меню завжди буде поверх усього */
+  }
+
+.burger {
+    display: none;
+    position: relative;
+    z-index: 9999;
+    align-items: center;
+    justify-content: flex-end;
+    width: 30px;
+    height: 18px;
+}
+
+.burger span {
+    height: 2px;
+    width: 100%;
+    transform: scale(1);
+    background-color: #fff;
+}
+
+.burger::before, .burger::after {
+    content: "";
+    position: absolute;
+    height: 2px;
+    width: 100%;
+    background-color: #fff;
+    transition: all 0.3s ease 0s;
+}
+
+.burger::before {
+    top: 0;
+}
+
+.burger::after {
+    bottom: 0;
+}
+
+.burger.active span {
+    transform: scale(0);
+}
+
+.burger.active::before {
+    top: 50%;
+    transform: rotate(-45deg) translate(0, -50%);
+}
+
+.burger.active::after {
+    bottom: 50%;
+    transform: rotate(45deg) translate(0, 50%);
+}
+
+@media (max-width:900px) {
+    .header__block {
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .burger {
+        display: flex;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        position: fixed;
+        height: 100%;
+        width: 100%;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        overflow-y: auto;
+        padding: 50px 0px;
+        background: rgba(0,0,0,0.5);
+-webkit-backdrop-filter: blur(4px);
+backdrop-filter: blur(4px);
+border: 1px solid rgba(0,0,0,0.25);
+        animation: burgerAnimation 0.4s;
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    nav ul {
+        flex-direction: column;
+        row-gap: 30px;
+        
+    }
+
+    .list span{
+        display: none;
+
+    }
+}
+
+@media (max-width:500px){
+.Img{
+    width: 50px;
+}
+}
+
+@keyframes burgerAnimation {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}

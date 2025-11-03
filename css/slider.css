@@ -1,0 +1,91 @@
+.slider__wrapper {
+  padding-top: 52px;
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+  overflow: hidden;
+  
+}
+
+.slider {
+  display: flex;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+.slider img {
+  position: relative;
+  flex: 0 0 100%;
+  width: 85%;
+  max-width: 1000px;
+  height: auto;
+  margin: 0 auto;
+  display: block;
+  object-fit: cover;
+  filter: brightness(50%);
+}
+
+
+/* === Стрілки === */
+.arrow {
+  position: absolute;
+  top: 55%;
+  transform: translateY(-50%);
+  background: none;
+  color: #fff;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  padding: 10px;
+  transition: opacity 0.3s;
+  z-index: 2;
+}
+
+.arrow:hover {
+  opacity: 0.7;
+}
+
+.arrow.left {
+  left: 10px;
+}
+
+.arrow.right {
+  right: 10px;
+}
+
+
+@media (max-width: 1200px) {
+  .slider__wrapper {
+    max-width: 800px;
+  }
+}
+
+@media (max-width: 900px) {
+  .slider__wrapper {
+    max-width: 650px;
+  }
+}
+
+
+@media (max-width: 700px) {
+  .slider__wrapper {
+    max-width: 500px;
+  }
+
+  .arrow {
+    font-size: 1.5rem;
+  }
+  
+}
+
+@media (max-width: 500px) {
+  .slider__wrapper {
+    max-width: 90%;
+  }
+}
+
+
+
+
+
+

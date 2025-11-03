@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header id="header">
+        <div class="header__block">
+        <div class="header__logo"><img class="Img" src="./img/header/logo.png" alt=""></div>
+        <nav class="header__menu">
+            <ul class="list">
+                <li class="item"><a href="#" class="link" data-uk="ГОЛОВНА" data-en="HOME">ГОЛОВНА</a></li>
+                <span>|</span>
+                <li class="item"><a href="#" class="link" data-uk="ПРО НАС" data-en="ABOUT US">ПРО НАС</a></li>
+                <span>|</span>
+                <li class="item"><a href="#" class="link" data-uk="ЗАБРОНЮВАТИ" data-en="BOOK">ЗАБРОНЮВАТИ</a></li>
+                <span>|</span>
+                <li class="item"><a href="#" class="link" data-uk="КОНТАКТИ" data-en="CONTACTS">КОНТАКТИ</a></li>
+                <span>|</span>
+
+                <!-- 🔽 Ось тут був “dfd” — тепер замінено на перемикач мови -->
+                <li class="item" id="lang">
+                    <select id="languageSwitcher">
+                        <option value="uk">🇺🇦</option>
+                        <option value="en">En</option>
+                    </select>
+                </li>
+            </ul>
+        </nav>
+        <div class="burger">
+            <span></span>
+        </div>
+        </div>
+    </header>
+    <main class="page">
+        <div class="page__time">
+            <div class="time__first">
+                <img src="./img/main/back.png" alt="">
+             <div class="text">
+                <h1>HolidayTime</h1>
+                <p>Автентичний відпочинок серед українського колориту!</p>
+             </div>
+            </div>
+        </div>
+        <div class="page__Slider">
+            <section class="important">
+              <div class="slider__wrapper">
+                <div class="slider">
+                  <img src="./img/main/first.png" alt="">
+                  <img src="./img/main/second.png" alt="">
+                  <img src="./img/main/third.png" alt="">
+                  <img src="./img/main/for.png" alt="">
+                </div>
+          
+                <!-- Стрілочки -->
+                <button class="arrow left" id="prevBtn">&#10094;</button>
+                <button class="arrow right" id="nextBtn">&#10095;</button>
+              </div>
+             
+            </section>
+            
+          <div class="page__block">
+            <div class="block__important">
+                <div class="important__img">
+                    <img src="./img/main/happy.png" alt="">
+                </div>
+                <div class="important__text">
+                    <p>Активний відпочинок у нетипових лоцаціях. Незаймана природа та місцевий колорит
+                        подарують Вам незабутні враження.</p>
+                </div>
+            </div>
+          </div>
+          
+    </main>
+    <footer class="footer">
+
+    </footer>
+
+    <script src="./index.js"></script>
+</body>
+</html>

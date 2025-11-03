@@ -1,0 +1,66 @@
+.time__first {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    padding: 20px 0;
+    
+}
+
+.time__first img {
+
+    filter: brightness(50%); /* затемнення на 50% */
+    width: 85%;         /* трохи менше, щоб не вилазило */
+    max-width: 1000px;  /* не перевищує нормальний розмір */
+    height: auto;
+    display: block;
+    margin: 0 auto;
+    /* border-radius: 10px; для краси, можеш прибрати */
+}
+
+.text {
+    color: #fff;
+    position: absolute;
+    text-align: center;
+    
+}
+
+.text p{
+    font-weight: 900;
+    
+}
+/* Зменшуємо поступово, щоб виглядало пропорційно */
+@media (max-width: 1000px) {
+    .time__first img {
+        max-width: 800px;
+    }
+}
+
+@media (max-width: 700px) {
+    .time__first img {
+        max-width: 600px;
+    }
+
+    .text h1{
+       font-size: 22px;
+    }
+
+    .text p{
+        font-size: 15px;
+    }
+}
+
+@media (max-width: 500px) {
+    .time__first img {
+        max-width: 400px;
+    }
+    .text h1{
+        font-size: 15px;
+     }
+ 
+     .text p{
+         font-size: 10px;
+     }
+}
